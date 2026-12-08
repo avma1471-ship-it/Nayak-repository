@@ -1,0 +1,6 @@
+{
+  "name": "ChemLab",
+  "description": "Interactive virtual chemistry laboratory where users perform real-time chemical experiments using a complete catalog of chemicals, reagents, glassware, and apparatus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

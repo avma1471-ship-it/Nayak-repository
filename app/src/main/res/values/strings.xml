@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ChemLab</string>
+    <string name="nav_bench">Bench</string>
+    <string name="nav_chemicals">Chemicals</string>
+    <string name="nav_materials">Materials</string>
+    <string name="nav_experiments">Experiments</string>
+</resources>
